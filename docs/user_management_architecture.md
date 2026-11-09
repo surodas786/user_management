@@ -121,3 +121,4 @@ HTTP-only cookies are a fixed requirement and were not evaluated.
 - Logout ends all of a user's sessions, not just the current one.
 - CSRF protection relies on the frontend and API being same-site.
 - All operations are serialized and the whole file is rewritten on each change, so throughput is limited.
+- This is only for demo purpose. Nothing serious
